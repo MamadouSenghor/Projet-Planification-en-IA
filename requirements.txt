@@ -1,0 +1,17 @@
+# General
+ipython
+ipykernel
+swig
+gymnasium
+gymnasium[box2d]
+# Commun
+numpy
+opencv-python
+pytorch
+matplotlib
+# DQN
+tensordict
+torchrl
+pandas
+# PPO
+tensorboard
